@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.log
+screenshots/
+data/
+*.stl
+*.dcm
+*.nii
+*.nii.gz
+build/
+dist/
+*.spec
